@@ -1,0 +1,6 @@
+# Files Claude must not edit by hand. Read by the workspace guard (guard.mjs, "protected" rule).
+# One glob per line, relative to the repo root, forward slashes; * = within one folder, ** = any depth.
+# Only EXISTING files are protected: creating a new file (a new migration) is allowed. Change a
+# protected file through its generator, or set CLAUDE_ALLOW_PROTECTED=1 for a deliberate edit.
+web/drizzle/*.sql   # applied migrations are immutable; add a new one via drizzle-kit generate
+web/drizzle/meta/** # drizzle-kit snapshots and journal; generated
