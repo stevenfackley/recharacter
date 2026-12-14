@@ -59,6 +59,11 @@ updates:
       # Revisit once eslint-config-next ships peer support for ESLint 10.
       - dependency-name: "eslint"
         update-types: ["version-update:semver-major"]
+      # Majors deferred to issue #122 (2026-12 dependency wave).
+      - dependency-name: "postgres"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@testing-library/jest-dom"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "docker"
     directories:
@@ -81,6 +86,13 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    ignore:
+      # .NET 11 images need the app retargeted from net10.0 first; deferred
+      # to issue #122 (2026-12 dependency wave).
+      - dependency-name: "dotnet/sdk"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "dotnet/aspnet"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
