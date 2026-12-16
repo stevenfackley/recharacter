@@ -41,7 +41,7 @@ Details: [`docs/architecture.md`](docs/architecture.md) · Design spec: [`docs/s
 
 ## Quickstart
 
-Prereqs: .NET 10 SDK, Node 22+, Docker Desktop. Full setup: [`docs/development.md`](docs/development.md).
+Prereqs: .NET 10 SDK, Node 22+, a running Docker Engine (on the Windows dev box: `docker-up`). Full setup: [`docs/development.md`](docs/development.md).
 
 ```bash
 # Rules engine + routing API
