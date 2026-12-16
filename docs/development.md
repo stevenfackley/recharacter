@@ -6,7 +6,7 @@
 |------|---------|-------|
 | .NET SDK | 10.x | solution file is the newer `ReCharacter.slnx` format — all `dotnet` commands handle it transparently |
 | Node.js | 22+ | repo developed on v26 |
-| Docker Desktop | running | required by `compose.dev.yaml` (local Postgres + RustFS) |
+| Docker Engine | running (Windows dev box: `docker-up`) | required by `compose.dev.yaml` (local Postgres + RustFS) |
 
 ## First-time setup
 
